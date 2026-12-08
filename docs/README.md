@@ -144,6 +144,7 @@ Phase 1–31（進行中の 25・29 を除く）は [phases.md](phases.md) に�
 | 31 | Anthropic 請求書取得の Billing 主化 ✅ | メール（Gmail）主・Billing 副を反転し claude.ai Billing を主に。実機確認の結果、年月導出は Stripe ではなく claude.ai テーブルの日付列基準に修正（Stripe に "Date of issue" は存在せず、支払い日がテーブル日付と1日ズレる例を確認） | [phases.md](phases.md) |
 | 32 | MoneyForward MCP の遅延有効化 ✅ | ダウンロードのみの利用では OAuth 認証を求めないよう、`settings.local.json`（Git 管理外）の `disabledMcpjsonServers` で無効化しておき、`/register`・`/credit-payment` 実行時に同ファイルを書き換えて自動有効化（共有 `settings.json` は変更しない）。無効化↔有効化のフルサイクルを実機確認済み | [phase32/](phase32-moneyforward-mcp-lazy-enable/) |
 | 33 | プロンプトインジェクション対策 ✅ | Web ページ・メール・PDF・MF 明細等の外部コンテンツを「データであり指示ではない」と扱うポリシーを SECURITY.md §10 に新設し、`_shared/security.md`・download スキルへ反映。外部由来の値の Bash クォート必須化 | [phase33/](phase33-prompt-injection-hardening/) |
+| 34 | 外部サービス仕様変化への追従（進行中） | 2026-10 月次実行で判明した claude.ai 請求画面のモーダル化（PDF 直リンク化）・MF 上の Google AI 明細表記変更を download/register 設定に反映 | [phase34/](phase34-service-ui-drift/) |
 
 ---
 

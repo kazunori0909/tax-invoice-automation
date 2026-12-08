@@ -11,8 +11,8 @@ duplicate_check:
 
 mf_search:
   # card（MF 連携カード名）は local.yml の services.google-ai.card を参照
-  keyword: "GOOGLE PLAY JAPAN"
-  # MFカード明細上の表記は "GOOGLE PLAY JAPAN"（2026-06-19 実機確認）
+  keyword: "GOOGLE ONE"
+  # MFカード明細上の表記は "GOOGLE GOOGLE ONE"（2026-10-20 実機確認）
 
 trade_partner: "Google Asia Pacific Pte. Ltd."
 
